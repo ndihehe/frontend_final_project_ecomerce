@@ -1,6 +1,6 @@
-# F2 Frontend — Nền tảng TMĐT Hoa tươi & Quà tặng Hỏa tốc 2 Giờ
+# Fleur Store — Frontend (Đề tài F2)
 
-Repository Frontend độc lập cho **Vai trò B (Frontend & Digital Marketing)** của Đồ án cuối kỳ môn Thương mại điện tử (**Đề tài F2**).
+Repository Frontend độc lập của **Fleur Store** — Vai trò B (Frontend & Digital Marketing), Đồ án cuối kỳ môn Thương mại điện tử (**Đề tài F2**: Hoa tươi & Quà tặng Hỏa tốc 2 Giờ).
 
 ## Tech Stack
 - **Framework:** Next.js 15 (App Router) + React 19 + TypeScript
